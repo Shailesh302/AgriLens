@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-mist text-ink antialiased;
+    background-image:
+      radial-gradient(circle at top left, rgba(220, 252, 231, 0.9), transparent 32%),
+      radial-gradient(circle at 90% 0%, rgba(16, 185, 129, 0.12), transparent 26%);
+    min-height: 100vh;
+  }
+  h1, h2, h3 {
+    @apply font-display tracking-tight text-forest-deep;
+  }
+  :focus-visible {
+    outline: 2px solid #166534;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition duration-200;
+  }
+  .btn-primary {
+    @apply btn bg-forest text-white shadow-card hover:-translate-y-0.5 hover:bg-forest-dark;
+  }
+  .btn-secondary {
+    @apply btn border border-forest/20 bg-white text-forest hover:-translate-y-0.5 hover:border-forest/40 hover:bg-leaf;
+  }
+  .card {
+    @apply rounded-3xl border border-forest/10 bg-white shadow-sm transition duration-200;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.18em] text-forest;
+  }
+}

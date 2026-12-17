@@ -1,0 +1,1044 @@
+{
+  "reviewedOn": "2026-12-17",
+  "symptoms": [
+    {
+      "id": "rice-diamond-lesions",
+      "cropId": "rice",
+      "name": "Diamond-shaped leaf lesions",
+      "description": "Elliptical or spindle-shaped lesions with whitish to grey centres and red to brownish borders."
+    },
+    {
+      "id": "rice-brown-spots",
+      "cropId": "rice",
+      "name": "Circular brown leaf spots",
+      "description": "Circular to oval brown spots with light brown to grey centres and reddish-brown margins."
+    },
+    {
+      "id": "rice-sheath-lesions",
+      "cropId": "rice",
+      "name": "Sheath, collar, or node lesions",
+      "description": "Greenish-grey or brown lesions on the leaf sheath near the water line, or on the collar and node."
+    },
+    {
+      "id": "rice-yellow-drying",
+      "cropId": "rice",
+      "name": "Yellowing and drying of leaves",
+      "description": "Water-soaked to yellow-orange stripes along leaf blades that dry into straw-coloured streaks."
+    },
+    {
+      "id": "rice-leaf-rolling",
+      "cropId": "rice",
+      "name": "Seedling leaf rolling",
+      "description": "Infected seedling leaves turn greyish-green and roll upward before drying."
+    },
+    {
+      "id": "rice-wilting",
+      "cropId": "rice",
+      "name": "Wilting of leaves or seedlings (kresek)",
+      "description": "Rapid seedling wilting (kresek) or wilting of leaves when large spots coalesce."
+    },
+    {
+      "id": "wheat-yellow-stripes",
+      "cropId": "wheat",
+      "name": "Yellow rust stripes on leaves",
+      "description": "Narrow stripes of yellow to orange-yellow spore pustules along leaf blades and sheaths."
+    },
+    {
+      "id": "wheat-orange-pustules",
+      "cropId": "wheat",
+      "name": "Orange-brown leaf pustules",
+      "description": "Scattered circular or elliptical orange-brown to reddish-brown pustules on leaves."
+    },
+    {
+      "id": "wheat-black-pustules",
+      "cropId": "wheat",
+      "name": "Black stem and leaf pustules",
+      "description": "Dark reddish-brown pustules turning into shiny black teliospore masses as plants mature."
+    },
+    {
+      "id": "wheat-stem-lesions",
+      "cropId": "wheat",
+      "name": "Stem and spike rust lesions",
+      "description": "Ragged, erupting rust pustules occurring on stems, leaf sheaths, and spikes."
+    },
+    {
+      "id": "wheat-white-powder",
+      "cropId": "wheat",
+      "name": "White cottony powdery growth",
+      "description": "White to grey cottony fungal patches mainly on the upper surface of leaves."
+    },
+    {
+      "id": "wheat-chlorosis",
+      "cropId": "wheat",
+      "name": "Leaf chlorosis and yellowing",
+      "description": "Yellowing or chlorotic halos surrounding young fungal patches on leaves."
+    },
+    {
+      "id": "wheat-stunted-growth",
+      "cropId": "wheat",
+      "name": "Stunted and weakened plants",
+      "description": "Reduced plant vigour and stunting when infection begins early in the season."
+    },
+    {
+      "id": "tomato-concentric-spots",
+      "cropId": "tomato",
+      "name": "Dark concentric leaf spots",
+      "description": "Small black or dark brown spots on older lower leaves that enlarge with target-like concentric rings."
+    },
+    {
+      "id": "tomato-water-soaked",
+      "cropId": "tomato",
+      "name": "Water-soaked brown lesions",
+      "description": "Irregular water-soaked light to dark brown lesions that expand rapidly in cool, wet weather."
+    },
+    {
+      "id": "tomato-stem-lesions",
+      "cropId": "tomato",
+      "name": "Stem, petiole, or collar lesions",
+      "description": "Dark greasy patches on stems and petioles, or soft water-soaked collars on nursery seedlings."
+    },
+    {
+      "id": "tomato-yellow-leaves",
+      "cropId": "tomato",
+      "name": "Leaf yellowing",
+      "description": "Yellowing around leaf spots, lower-leaf chlorosis moving upward, or slight yellowing on emerging leaves."
+    },
+    {
+      "id": "tomato-wilting",
+      "cropId": "tomato",
+      "name": "Rapid or progressive wilting",
+      "description": "Sudden whole-plant wilt, progressive leaflet wilt, or seedling collapse in the nursery."
+    },
+    {
+      "id": "tomato-leaf-curling",
+      "cropId": "tomato",
+      "name": "Downward leaf curling and crinkling",
+      "description": "Downward rolling and crinkling of leaves that later turn leathery and brittle."
+    },
+    {
+      "id": "tomato-stunted-growth",
+      "cropId": "tomato",
+      "name": "Stunted, bushy growth",
+      "description": "Shortened internodes with extra lateral branches giving a pale, bushy, stunted habit."
+    },
+    {
+      "id": "tomato-root-rot",
+      "cropId": "tomato",
+      "name": "Nursery root and seedling rot",
+      "description": "Pre-emergence rotting of young roots and shoots in the nursery bed."
+    },
+    {
+      "id": "cotton-angular-spots",
+      "cropId": "cotton",
+      "name": "Angular, vein-limited leaf spots",
+      "description": "Water-soaked, greasy spots bounded by leaf veins that turn dark green, brown, or deep black."
+    },
+    {
+      "id": "cotton-black-arm",
+      "cropId": "cotton",
+      "name": "Dark black-arm stem lesions",
+      "description": "Infection moving down the petiole into young stems, forming dark black-arm lesions."
+    },
+    {
+      "id": "cotton-cotyledon-necrosis",
+      "cropId": "cotton",
+      "name": "Cotyledon and vein-net necrosis",
+      "description": "Necrotic spots on cotyledons and net-like browning along the veins of new leaves."
+    },
+    {
+      "id": "cotton-yellow-leaves",
+      "cropId": "cotton",
+      "name": "Leaf yellowing and withering",
+      "description": "Leaves turning yellow, withering, and dropping as vascular wilt or blight progresses."
+    },
+    {
+      "id": "cotton-wilting",
+      "cropId": "cotton",
+      "name": "Plant wilting and drooping",
+      "description": "Drooping and wilting of leaves followed by partial or complete drying of the plant."
+    },
+    {
+      "id": "cotton-leaf-curling",
+      "cropId": "cotton",
+      "name": "Leaf curling and thickened veins",
+      "description": "Upward or downward leaf curling with thickened small veins and occasional leaf-like enations."
+    },
+    {
+      "id": "cotton-stunted-growth",
+      "cropId": "cotton",
+      "name": "Shortened internodes and stunting",
+      "description": "Reduced internode length and stunted growth with fewer squares, flowers, and bolls."
+    },
+    {
+      "id": "chilli-white-powder",
+      "cropId": "chilli",
+      "name": "White powdery growth on leaves",
+      "description": "Characteristic white powdery fungal growth on the lower leaf surface or terminal shoot leaves."
+    },
+    {
+      "id": "chilli-leaf-curling",
+      "cropId": "chilli",
+      "name": "Leaf curling, puckering, and blistering",
+      "description": "Leaves curling toward the midrib with puckering, blistering, and thickened veins."
+    },
+    {
+      "id": "chilli-stunted-growth",
+      "cropId": "chilli",
+      "name": "Stunted, bushy growth with small leaves",
+      "description": "Shortened internodes, clusters of greatly reduced leaves, and a bushy stunted plant."
+    },
+    {
+      "id": "chilli-wilting",
+      "cropId": "chilli",
+      "name": "Whole-plant wilting without yellowing",
+      "description": "Sudden wilting of the entire plant without prior leaf yellowing."
+    }
+  ],
+  "crops": [
+    {
+      "id": "rice",
+      "name": "Rice",
+      "scientificName": "Oryza sativa",
+      "description": "Rice is a cereal grown in flooded lowlands and in rainfed or upland fields. The diseases below are limited to problems described by the International Rice Research Institute (IRRI) Rice Knowledge Bank.",
+      "commonSymptoms": [
+        "rice-diamond-lesions",
+        "rice-brown-spots",
+        "rice-sheath-lesions",
+        "rice-yellow-drying",
+        "rice-leaf-rolling",
+        "rice-wilting"
+      ]
+    },
+    {
+      "id": "wheat",
+      "name": "Wheat",
+      "scientificName": "Triticum aestivum",
+      "description": "Wheat is a temperate cereal. The records below cover the three wheat rusts and powdery mildew, using FAO and CIMMYT descriptions of symptoms and contributing conditions.",
+      "commonSymptoms": [
+        "wheat-yellow-stripes",
+        "wheat-orange-pustules",
+        "wheat-black-pustules",
+        "wheat-stem-lesions",
+        "wheat-white-powder",
+        "wheat-chlorosis",
+        "wheat-stunted-growth"
+      ]
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "scientificName": "Solanum lycopersicum",
+      "description": "Tomato is a widely grown fruit vegetable. Disease notes here come from Tamil Nadu Agricultural University (TNAU) horticultural disease pages and an ICAR-IIHR late-blight article.",
+      "commonSymptoms": [
+        "tomato-concentric-spots",
+        "tomato-water-soaked",
+        "tomato-stem-lesions",
+        "tomato-yellow-leaves",
+        "tomato-wilting",
+        "tomato-leaf-curling",
+        "tomato-stunted-growth",
+        "tomato-root-rot"
+      ]
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "scientificName": "Gossypium spp.",
+      "description": "Cotton is a fibre crop. These records cover Fusarium wilt, bacterial leaf blight, and cotton leaf curl disease as described in ICAR-CICR illustrated guides.",
+      "commonSymptoms": [
+        "cotton-angular-spots",
+        "cotton-black-arm",
+        "cotton-cotyledon-necrosis",
+        "cotton-yellow-leaves",
+        "cotton-wilting",
+        "cotton-leaf-curling",
+        "cotton-stunted-growth"
+      ]
+    },
+    {
+      "id": "chilli",
+      "name": "Chilli",
+      "scientificName": "Capsicum annuum",
+      "description": "Chilli is a pungent Capsicum crop. These records cover powdery mildew, leaf curl, and bacterial wilt using TNAU crop-protection pages and the ICAR-CCARI chilli disease notes.",
+      "commonSymptoms": [
+        "chilli-white-powder",
+        "chilli-leaf-curling",
+        "chilli-stunted-growth",
+        "chilli-wilting"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "irri-blast",
+      "title": "Blast (leaf and collar)",
+      "organization": "IRRI Rice Knowledge Bank",
+      "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/blast-leaf-collar",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "irri-blb",
+      "title": "Bacterial blight",
+      "organization": "IRRI Rice Knowledge Bank",
+      "url": "http://www.knowledgebank.irri.org/decision-tools/rice-doctor/rice-doctor-fact-sheets/item/bacterial-blight",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "irri-sheath",
+      "title": "Sheath blight",
+      "organization": "IRRI Rice Knowledge Bank",
+      "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/sheath-blight",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "irri-brown",
+      "title": "Brown spot",
+      "organization": "IRRI Rice Knowledge Bank",
+      "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/brown-spot",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "fao-wheat-rusts",
+      "title": "The wheat rusts",
+      "organization": "FAO",
+      "url": "https://www.fao.org/4/Y4011E/y4011e0g.htm",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "cimmyt-wheat-id",
+      "title": "Wheat diseases and pests: a guide for field identification",
+      "organization": "CIMMYT",
+      "url": "https://rusttracker.cimmyt.org/wp-content/uploads/2011/11/CIMMYT_Wheat_Diseases_Pests_ID_GUide.pdf",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "fao-wheat-pm",
+      "title": "Powdery mildew",
+      "organization": "FAO",
+      "url": "https://www.fao.org/3/y4011e/y4011e0l.htm",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "tnau-tomato",
+      "title": "Disease management of tomato (organic farming portal)",
+      "organization": "Tamil Nadu Agricultural University",
+      "url": "https://agritech.tnau.ac.in/org_farm/orgfarm_tomato_diseases.html",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "tnau-horti",
+      "title": "Disease management of horticultural crops",
+      "organization": "Tamil Nadu Agricultural University",
+      "url": "https://agritech.tnau.ac.in/org_farm/orgfarm_hortidiseases.html",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "icar-late-blight",
+      "title": "Late blight disease of tomato: A serious problem for Indian tomato farmers",
+      "organization": "ICAR-IIHR, Indian Horticulture",
+      "url": "https://epubs.icar.org.in/index.php/IndHort/article/download/164935/64599/508183",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "cicr-guide",
+      "title": "Illustrative guide for integrated management of cotton pests, diseases and nematodes",
+      "organization": "ICAR-CICR",
+      "url": "https://cicr.org.in/wp-content/uploads/2026/08/CICR_Illustrative-guide-for-integrated-management-for-Cotton-Pests-Diseases-and-Nematodes.pdf",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "cicr-north",
+      "title": "An illustrative guide to cotton cultivation in the north zone of India",
+      "organization": "ICAR-CICR",
+      "url": "https://cicr.org.in/wp-content/uploads/2026/05/An-Illustrative-Guide-to-Cotton-Cultivation-in-the-North-Zone-of-India-12-03-2026-2.pdf",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "tnau-chilli-pm",
+      "title": "Chilli diseases: powdery mildew",
+      "organization": "Tamil Nadu Agricultural University",
+      "url": "https://agritech.tnau.ac.in/crop_protection/chilli_diseases_3.html",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "tnau-chilli-curl",
+      "title": "Chilli diseases: leaf curl",
+      "organization": "Tamil Nadu Agricultural University",
+      "url": "https://agritech.tnau.ac.in/crop_protection/chilli_diseases_7.html",
+      "publicationDate": null,
+      "lastReviewed": null
+    },
+    {
+      "id": "ccari-chilli",
+      "title": "Chilli disease notes",
+      "organization": "ICAR-CCARI, Goa",
+      "url": "https://ccari.res.in/dss/chilli.html",
+      "publicationDate": null,
+      "lastReviewed": null
+    }
+  ],
+  "diseases": [
+    {
+      "id": "rice-blast",
+      "name": "Rice blast",
+      "cropId": "rice",
+      "pathogen": "Magnaporthe oryzae",
+      "description": "IRRI describes blast as a fungal disease that can affect the leaf, collar, node, neck, parts of the panicle, and sometimes the leaf sheath. Early lesions are white to grey-green with dark green borders. Older leaf lesions are elliptical or spindle-shaped, with whitish to grey centres and red to brownish borders. Some lesions look diamond-shaped. Lesions can enlarge and coalesce and kill entire leaves. IRRI notes that leaf blast lesions are usually elongated and pointed, which helps separate them from the rounder lesions of brown spot.",
+      "symptoms": [
+        "rice-diamond-lesions",
+        "rice-sheath-lesions"
+      ],
+      "symptomNotes": {
+        "rice-diamond-lesions": "Older leaf lesions are spindle- or diamond-shaped with grey centres and red to brown borders, not round brown spots.",
+        "rice-sheath-lesions": "IRRI states that blast can affect the collar and the node, as well as leaves."
+      },
+      "causes": [
+        "Caused by the fungus Magnaporthe oryzae, where blast spores are present.",
+        "IRRI associates leaf blast with low soil moisture, frequent and prolonged rain showers, cool daytime temperatures, and dew from large day-night temperature differences in upland rice."
+      ],
+      "prevention": [
+        "IRRI's fact sheet explains where blast is favoured, including prolonged leaf wetness and, in upland rice, dew and cooler conditions. Use that fact sheet with local extension advice before changing water or crop management.",
+        "AgriLens does not list fungicide products or rates."
+      ],
+      "generalManagement": [
+        "Compare lesion shape with brown spot before acting. IRRI says blast lesions are usually elongated and pointed at each end, while brown spot lesions tend to be rounder, brown, and surrounded by a yellow halo.",
+        "Management steps beyond identification should be taken from the linked IRRI fact sheet and a local agricultural officer."
+      ],
+      "sources": [
+        "irri-blast"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "rice-bacterial-blight",
+      "name": "Bacterial blight of rice",
+      "cropId": "rice",
+      "pathogen": "Xanthomonas oryzae pv. oryzae",
+      "description": "IRRI describes bacterial blight as causing wilting of seedlings, called kresek, and yellowing and drying of leaves. On seedlings, infected leaves turn greyish green and roll up, then yellow to straw-coloured and wilt. On older plants, lesions usually develop as water-soaked to yellow-orange stripes on blades, tips, or injured parts, with a wavy margin moving toward the leaf base. Young lesions may show milky bacterial ooze that later dries into small yellowish beads.",
+      "symptoms": [
+        "rice-yellow-drying",
+        "rice-wilting",
+        "rice-leaf-rolling"
+      ],
+      "symptomNotes": {
+        "rice-yellow-drying": "IRRI describes yellowing and drying of leaves, and yellow to straw-coloured seedling leaves.",
+        "rice-wilting": "Seedling wilting is called kresek. IRRI says it can be confused with early stem-borer damage.",
+        "rice-leaf-rolling": "On seedlings, IRRI says infected leaves roll up. That is not the same pattern as virus leaf curl on other crops."
+      },
+      "causes": [
+        "Caused by Xanthomonas oryzae pv. oryzae.",
+        "IRRI says the disease is more likely where infected weeds and stubbles are present. It favours about 25–34°C and relative humidity above 70%, and it spreads readily in strong winds and continuous heavy rain.",
+        "IRRI notes that bacterial blight can be severe on susceptible varieties under high nitrogen fertilisation."
+      ],
+      "prevention": [
+        "Remove weeds and stubbles of infected plants, which IRRI identifies as places where the disease is more likely to develop.",
+        "Avoid high nitrogen fertilisation on susceptible varieties. IRRI links severe blight with that condition.",
+        "AgriLens does not list bactericide products or rates."
+      ],
+      "generalManagement": [
+        "IRRI describes a simple ooze check: cut across a young lesion, place it in clear water, and look for turbid liquid streaming from the cut end. This is an identification aid, not a diagnosis by itself.",
+        "Confirm look-alike seedling wilt with a local officer before removing a crop or changing fertiliser."
+      ],
+      "sources": [
+        "irri-blb"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "rice-brown-spot",
+      "name": "Brown spot of rice",
+      "cropId": "rice",
+      "pathogen": "Described by IRRI as a fungal brown-spot disease; the fact sheet focuses on symptoms and conditions rather than a management recipe.",
+      "description": "IRRI describes brown spot as a fungal disease of the coleoptile, leaves, leaf sheath, panicle branches, glumes, and spikelets. The most visible damage is numerous large spots that can kill a whole leaf. Seedling lesions are small, circular, and yellow-brown or brown. Leaf lesions start small, circular, and dark brown to purple-brown. Fully developed lesions are circular to oval with a light brown to grey centre and a reddish-brown margin. On susceptible varieties, lesions about 5–14 mm long can cause leaves to wilt.",
+      "symptoms": [
+        "rice-brown-spots",
+        "rice-wilting"
+      ],
+      "symptomNotes": {
+        "rice-brown-spots": "Fully developed lesions are circular to oval, with a light brown to grey centre and a reddish-brown margin. IRRI says this pattern helps separate brown spot from elongated blast lesions.",
+        "rice-wilting": "IRRI says that on susceptible varieties, larger lesions can cause leaves to wilt."
+      },
+      "causes": [
+        "IRRI says brown spot develops at high relative humidity (about 86–100%) and temperatures between 16 and 36°C. Leaves must be wet for about 8–24 hours for infection.",
+        "It is common in unflooded, nutrient-deficient soils, or soils that accumulate toxic substances.",
+        "Major field sources listed by IRRI include infected seed, volunteer rice, infected rice debris, and weeds. The fungus can survive in seed for more than four years."
+      ],
+      "prevention": [
+        "Because IRRI lists infected seed, volunteer rice, debris, and weeds as major sources, clean seed and sanitation are relevant prevention themes. Follow the fact sheet and local seed advice.",
+        "IRRI also links the disease with unflooded, nutrient-deficient conditions. Correcting those conditions is a management question for local extension, not a fertiliser recipe from AgriLens.",
+        "AgriLens does not list fungicide products or rates."
+      ],
+      "generalManagement": [
+        "Check whether spots are circular and brown with a grey centre and reddish margin before treating the problem as blast.",
+        "Use the linked IRRI fact sheet for the full description of seed, debris, and nutrient conditions."
+      ],
+      "sources": [
+        "irri-brown"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "rice-sheath-blight",
+      "name": "Sheath blight of rice",
+      "cropId": "rice",
+      "pathogen": "Rhizoctonia solani",
+      "description": "IRRI describes sheath blight as a disease caused by Rhizoctonia solani. Symptoms usually appear from tillering to the milk stage. Initial lesions are oval or ellipsoidal and greenish grey, usually 1–3 cm long, on the leaf sheath just above the soil or water line. Lesions can expand to upper sheaths, leaves, and neighbouring tillers. Older leaf lesions are often irregular, with grey-white centres and brown margins. The pathogen does not produce aerially dispersed spores; spread depends on hyphae growing across tissues. IRRI says sheath blight can look similar to stem rot and stem-borer injury.",
+      "symptoms": [
+        "rice-sheath-lesions",
+        "rice-brown-spots"
+      ],
+      "symptomNotes": {
+        "rice-sheath-lesions": "The characteristic early lesions are on the leaf sheath, just above the soil or water line.",
+        "rice-brown-spots": "Older lesions on leaves often have grey-white centres and brown margins. They are irregular rather than the round spots of brown spot."
+      },
+      "causes": [
+        "Caused by Rhizoctonia solani.",
+        "IRRI associates the disease with high temperature (about 28–32°C), high nitrogen fertiliser, canopy relative humidity of about 85–100%, rainy-season conditions, high seeding rates or close spacing, and a dense canopy."
+      ],
+      "prevention": [
+        "Avoid the dense, high-nitrogen, high-humidity canopy conditions IRRI lists as favourable. Seeding rate and spacing are part of that canopy.",
+        "AgriLens does not list fungicide products or rates."
+      ],
+      "generalManagement": [
+        "IRRI suggests confirming sheath blight by irregular sheath lesions, initially water-soaked to greenish grey and later greyish white with a brown margin, and by checking for sclerotia.",
+        "Do not assume sheath lesions are stem-borer damage or stem rot without a local check."
+      ],
+      "sources": [
+        "irri-sheath"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "wheat-stripe-rust",
+      "name": "Wheat stripe rust (yellow rust)",
+      "cropId": "wheat",
+      "pathogen": "Puccinia striiformis f. sp. tritici",
+      "description": "FAO describes stripe, or yellow, rust as producing stripes of yellow urediniospores on leaves and spikes, and rarely on leaf sheaths. Because it attacks early, stunted and weakened plants often occur. CIMMYT's field guide describes yellow to orange-yellow pustules that usually form narrow stripes on leaves, and also on leaf sheaths, necks, and glumes. CIMMYT states that control is by resistant varieties.",
+      "symptoms": [
+        "wheat-yellow-stripes",
+        "wheat-stunted-growth"
+      ],
+      "symptomNotes": {
+        "wheat-yellow-stripes": "The yellowing is stripes of yellow to orange-yellow pustules, not a uniform yellow leaf.",
+        "wheat-stunted-growth": "FAO says early attack often leaves plants stunted and weakened."
+      },
+      "causes": [
+        "Caused by Puccinia striiformis f. sp. tritici.",
+        "FAO describes it as a disease of cooler wheat climates, about 2–15°C. CIMMYT says it can develop rapidly with free moisture and temperatures about 10–20°C, and that urediniospore production is reduced or stops above about 25°C.",
+        "Primary infections come from wind-borne spores. FAO notes that no alternate host is known."
+      ],
+      "prevention": [
+        "CIMMYT's field guide states that control is by means of resistant varieties. Choose varieties with local advice for the rust races in your area.",
+        "AgriLens does not list fungicide products or rates."
+      ],
+      "generalManagement": [
+        "Separate stripe rust from leaf rust by the stripe pattern and yellow-orange colour. Leaf rust pustules are scattered orange-brown spots, mainly on the upper leaf surface.",
+        "Use the FAO chapter and the CIMMYT field guide before making a variety or fungicide decision."
+      ],
+      "sources": [
+        "fao-wheat-rusts",
+        "cimmyt-wheat-id"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "wheat-leaf-rust",
+      "name": "Wheat leaf rust (brown rust)",
+      "cropId": "wheat",
+      "pathogen": "Puccinia triticina",
+      "description": "FAO describes common leaf rust, or brown rust, as isolated uredinia on the upper leaf surface and rarely on leaf sheaths, caused by Puccinia triticina. It develops rapidly between about 10 and 30°C. Losses come mainly from reduced floret set and shrivelled grain. CIMMYT describes circular or slightly elliptical orange to orange-brown pustules, smaller than stem-rust pustules, mostly on the upper surfaces of leaves and leaf sheaths.",
+      "symptoms": [
+        "wheat-orange-pustules"
+      ],
+      "symptomNotes": {
+        "wheat-orange-pustules": "These are orange to orange-brown pustules of spores, usually scattered on the upper leaf surface, not the round necrotic spots seen in some other diseases."
+      },
+      "causes": [
+        "Caused by Puccinia triticina.",
+        "CIMMYT says the disease can develop rapidly when free moisture is available and temperatures are near 20°C. New generations of spores can be produced about every 10–14 days in favourable conditions.",
+        "Spores are wind-borne and can travel long distances."
+      ],
+      "prevention": [
+        "The cited FAO and CIMMYT references treat resistant cultivars as the main way to limit rust loss. Confirm current variety recommendations locally, because rust populations change.",
+        "AgriLens does not list fungicide products or rates."
+      ],
+      "generalManagement": [
+        "Check whether pustules are small, scattered, and orange-brown on the upper leaf. Stem rust pustules are larger, darker, and also occur on stems and spikes.",
+        "Read the FAO wheat-rust chapter and the CIMMYT identification guide for side-by-side comparisons."
+      ],
+      "sources": [
+        "fao-wheat-rusts",
+        "cimmyt-wheat-id"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "wheat-stem-rust",
+      "name": "Wheat stem rust (black rust)",
+      "cropId": "wheat",
+      "pathogen": "Puccinia graminis f. sp. tritici",
+      "description": "FAO describes stem rust as isolated uredinia on upper and lower leaf surfaces, stems, and spikes. It is also called black rust because shiny black teliospores form in the uredinium late in the season or when conditions are unfavourable. CIMMYT describes dark reddish-brown pustules on both sides of the leaves, on stems, and on spikes. As spore masses break through, the surface can look ragged. Masses of black teliospores may appear as plants mature.",
+      "symptoms": [
+        "wheat-orange-pustules",
+        "wheat-black-pustules",
+        "wheat-stem-lesions"
+      ],
+      "symptomNotes": {
+        "wheat-orange-pustules": "Active pustules are dark reddish brown and can occur on leaves as well as stems.",
+        "wheat-black-pustules": "Black colour usually refers to teliospore masses that form later, not to a separate black leaf-spot disease.",
+        "wheat-stem-lesions": "Pustules occur on stems and spikes as well as leaves. FAO lists that pattern as a feature of stem rust."
+      },
+      "causes": [
+        "Caused by Puccinia graminis f. sp. tritici.",
+        "FAO says stem rust is favoured by humid conditions and warmer temperatures of about 15–35°C.",
+        "CIMMYT notes the alternate hosts Berberis and Mahonia. Primary infections develop from wind-borne spores."
+      ],
+      "prevention": [
+        "Use resistant varieties recommended for local stem-rust races. The FAO chapter describes stem rust as the most damaging of the wheat rusts when conditions suit it.",
+        "AgriLens does not list fungicide products or rates."
+      ],
+      "generalManagement": [
+        "Look for larger dark reddish-brown pustules on stems and both leaf surfaces. Leaf rust is generally confined to smaller orange-brown pustules on the upper leaf surface.",
+        "Take variety and spray decisions from local rust surveillance, not from this symptom match."
+      ],
+      "sources": [
+        "fao-wheat-rusts",
+        "cimmyt-wheat-id"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "wheat-powdery-mildew",
+      "name": "Wheat powdery mildew",
+      "cropId": "wheat",
+      "pathogen": "Blumeria graminis f. sp. tritici",
+      "description": "FAO describes powdery mildew of wheat as white to grey, cottony fungal growth, mostly on the upper leaf surface. Pustules often begin as small white circular patches, frequently surrounded by chlorosis. Patches can join into large masses. Tissue around older pustules dies and turns brown, and severely diseased leaves collapse. The fungus grows only on living tissue. Dark round cleistothecia can form in older fungal growth.",
+      "symptoms": [
+        "wheat-white-powder",
+        "wheat-chlorosis"
+      ],
+      "symptomNotes": {
+        "wheat-white-powder": "FAO describes white to grey cottony growth, mostly on the upper leaf surface.",
+        "wheat-chlorosis": "Chlorosis often surrounds young pustules. This is not the striped yellow pustules of stripe rust."
+      },
+      "causes": [
+        "Caused by Blumeria graminis f. sp. tritici, an obligate parasite.",
+        "FAO describes integrated management with genetic resistance as the cornerstone, and states that proper management of nitrogen fertilisation is essential to reduce risk."
+      ],
+      "prevention": [
+        "FAO says an integrated programme should use genetic resistance as the cornerstone, with cultural management including nitrogen management.",
+        "FAO discusses fungicides but AgriLens does not repeat product names or rates. Any spray decision needs local monitoring and extension advice."
+      ],
+      "generalManagement": [
+        "Distinguish this white surface growth from rust. Rust forms raised yellow, orange-brown, or dark pustules that rupture the leaf, rather than a cottony white coating.",
+        "Use the FAO powdery-mildew chapter for the full discussion of resistance, nitrogen, and fungicide caution."
+      ],
+      "sources": [
+        "fao-wheat-pm"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "tomato-early-blight",
+      "name": "Early blight of tomato",
+      "cropId": "tomato",
+      "pathogen": "Alternaria solani",
+      "description": "TNAU describes early blight, caused by Alternaria solani, as common on tomato foliage at any growth stage. It often starts as small black lesions on older foliage. Spots enlarge and develop concentric rings in a target pattern. Tissue around the spots may turn yellow. Stems can develop similar lesions, and lesions near the soil line may girdle the plant. TNAU also notes that severe infection kills foliage and can expose fruit to sunscald. The lower leaves are more susceptible than the upper ones, and high-moisture conditions favour infection.",
+      "symptoms": [
+        "tomato-concentric-spots",
+        "tomato-yellow-leaves",
+        "tomato-stem-lesions"
+      ],
+      "symptomNotes": {
+        "tomato-concentric-spots": "Larger spots are dark brown with concentric rings.",
+        "tomato-yellow-leaves": "Tissue surrounding the spots may turn yellow.",
+        "tomato-stem-lesions": "Stem lesions resemble leaf lesions and can girdle the stem near the soil line."
+      },
+      "causes": [
+        "Caused by the fungus Alternaria solani.",
+        "TNAU says the pathogen is airborne, survives as conidia in soil, and infects more readily when plants are grown under high moisture. Lower leaves are more susceptible."
+      ],
+      "prevention": [
+        "TNAU's horticultural disease page lists removal and destruction of affected plant parts, and crop rotation, as ways to reduce incidence.",
+        "The tomato disease page also says not to grow tomato in soils where potato was grown intensively, and to rotate with a non-solanaceous crop.",
+        "AgriLens does not list fungicide products or rates."
+      ],
+      "generalManagement": [
+        "Remove and destroy affected leaves and stems, as TNAU describes, and rotate away from tomato and potato.",
+        "Target-like spots can still be confused with other blights. Confirm with a local officer if the crop is spreading quickly in cool wet weather, which fits late blight better."
+      ],
+      "sources": [
+        "tnau-horti",
+        "tnau-tomato"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "tomato-late-blight",
+      "name": "Late blight of tomato",
+      "cropId": "tomato",
+      "pathogen": "Phytophthora infestans",
+      "description": "TNAU describes late blight, caused by Phytophthora infestans, as water-soaked light-brown lesions on foliage that can spread through the leaf and petiole. In moist weather an entire leaf may be killed in one to four days, and severely diseased plants wilt. A whitish fungal growth can be seen on the lower leaf surface. Fruit shows dark olive greasy spots. An ICAR-IIHR article in Indian Horticulture describes small irregular water-soaked spots that turn dark brown, with white growth underneath the leaf in humid conditions, and dark greasy patches on stems.",
+      "symptoms": [
+        "tomato-water-soaked",
+        "tomato-wilting",
+        "tomato-stem-lesions"
+      ],
+      "symptomNotes": {
+        "tomato-water-soaked": "Lesions are water-soaked and light to dark brown, and they can kill leaf tissue quickly in moist weather.",
+        "tomato-wilting": "TNAU says severely diseased plants wilt within a few days.",
+        "tomato-stem-lesions": "TNAU says the lesion spreads to the petiole. The ICAR-IIHR article describes dark, greasy-looking stem patches."
+      },
+      "causes": [
+        "Caused by Phytophthora infestans.",
+        "TNAU links severe spread with humid, cloudy, moist weather. The ICAR-IIHR article says the pathogen spreads by airborne spores and is favoured by cool, wet, humid conditions, citing about 15–18°C and relative humidity above 90%."
+      ],
+      "prevention": [
+        "The ICAR-IIHR article discusses resistant hybrids such as Arka Abhed F1 where they are recommended, crop rotation, wider spacing and staking for airflow, mulching, drainage, and avoiding overhead irrigation.",
+        "That article also discusses copper-based preventive sprays and gives rates. AgriLens does not repeat those rates. Read the article and confirm any spray with local extension.",
+        "TNAU's organic-farming page describes a wood-ash preparation. That is the source's recommendation, not an AgriLens dosage."
+      ],
+      "generalManagement": [
+        "Late blight moves fast. The whitish growth on the underside is late blight sporulation, not the white powder of powdery mildew.",
+        "Use the ICAR-IIHR article and TNAU pages together with a local officer if plants are collapsing in cool wet weather."
+      ],
+      "sources": [
+        "tnau-tomato",
+        "icar-late-blight"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "tomato-fusarium-wilt",
+      "name": "Fusarium wilt of tomato",
+      "cropId": "tomato",
+      "pathogen": "Fusarium oxysporum f. sp. lycopersici",
+      "description": "TNAU describes Fusarium wilt as starting with clearing of the veinlets and chlorosis. Younger leaves may die in succession and the plant can wilt. In the field, lower leaves yellow first, leaflets wilt and die, and the pattern moves upward. Later the vascular system turns brown. Plants become stunted and die.",
+      "symptoms": [
+        "tomato-yellow-leaves",
+        "tomato-wilting",
+        "tomato-stunted-growth"
+      ],
+      "symptomNotes": {
+        "tomato-yellow-leaves": "Yellowing often begins on the lower leaves.",
+        "tomato-wilting": "Affected leaflets wilt and die, and the plant may wilt over a few days.",
+        "tomato-stunted-growth": "TNAU says plants become stunted and die."
+      },
+      "causes": [
+        "Caused by Fusarium oxysporum f. sp. lycopersici.",
+        "TNAU describes it as important in nurseries and fields. The vascular browning is an internal sign, not an external stem spot."
+      ],
+      "prevention": [
+        "TNAU says to inspect the nursery, remove and destroy affected plants, and rotate with a non-host such as cereals.",
+        "The same page mentions chemical drenches and seed treatment rates. AgriLens does not repeat those rates."
+      ],
+      "generalManagement": [
+        "Cut the lower stem lengthwise. TNAU describes browning of the vascular system in later stages. Bacterial wilt instead produces a white bacterial ooze in water and often wilts a full-grown plant rapidly.",
+        "Do not treat yellowing plus wilt as one disease. Leaf curl can also stunt plants, but it curls and crinkles leaves."
+      ],
+      "sources": [
+        "tnau-horti"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "tomato-bacterial-wilt",
+      "name": "Bacterial wilt of tomato",
+      "cropId": "tomato",
+      "pathogen": "Listed by TNAU as Pseudomonas solanacearum",
+      "description": "TNAU describes bacterial wilt as one of the most serious tomato diseases, favoured by relatively high soil moisture and soil temperature. The characteristic symptom is rapid and complete wilting of normally grown plants. Lower leaves may drop before wilting. The pathogen is mostly confined to the vascular region. Cut tissue can show yellow-brown discoloration. When infected parts are cut and placed in clear water, a white streak of bacterial ooze comes from the cut ends.",
+      "symptoms": [
+        "tomato-wilting"
+      ],
+      "symptomNotes": {
+        "tomato-wilting": "TNAU calls rapid and complete wilting of otherwise grown plants the characteristic symptom. Lower leaves may drop first."
+      },
+      "causes": [
+        "TNAU names Pseudomonas solanacearum. This bacterium is widely discussed in later literature as Ralstonia solanacearum; AgriLens keeps the name used on the cited page.",
+        "Relatively high soil moisture and soil temperature favour the disease."
+      ],
+      "prevention": [
+        "TNAU reports these rotations as effective in reducing bacterial wilt of tomato: cowpea–maize–cabbage, okra–cowpea–maize, maize–cowpea–maize, and finger millet–eggplant.",
+        "The page also mentions a streptocycline seedling dip and a rate. AgriLens does not repeat that rate."
+      ],
+      "generalManagement": [
+        "Use the water test TNAU describes: a white bacterial streak from the cut end supports bacterial wilt rather than Fusarium wilt.",
+        "Rapid wilt of a previously normal plant, without the leaf curl and severe stunting of tomato leaf curl, is the pattern to compare."
+      ],
+      "sources": [
+        "tnau-horti"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "tomato-leaf-curl",
+      "name": "Tomato leaf curl",
+      "cropId": "tomato",
+      "pathogen": "Tomato leaf curl virus, as described by TNAU; transmitted by whitefly (Bemisia tabaci)",
+      "description": "TNAU describes tomato leaf curl as a whitefly-transmitted virus disease. Plants are severely stunted, with downward rolling and crinkling of the leaves. Newly emerging leaves show a slight yellow colour and then curl. Older leaves become leathery and brittle. Nodes and internodes are much shorter. Plants look pale, produce extra lateral branches, and appear bushy.",
+      "symptoms": [
+        "tomato-leaf-curling",
+        "tomato-stunted-growth",
+        "tomato-yellow-leaves"
+      ],
+      "symptomNotes": {
+        "tomato-leaf-curling": "TNAU describes downward rolling and crinkling, later with leathery older leaves.",
+        "tomato-stunted-growth": "Plants are severely stunted, with shortened nodes and internodes and a bushy habit.",
+        "tomato-yellow-leaves": "New leaves may show slight yellow colouration before they curl. This is not the lower-leaf yellowing described for Fusarium wilt."
+      },
+      "causes": [
+        "TNAU says the disease is transmitted by the whitefly Bemisia tabaci.",
+        "Collateral hosts can harbour the virus."
+      ],
+      "prevention": [
+        "TNAU says to remove and destroy affected plants, and to remove alternate or collateral hosts during weeding.",
+        "TNAU also says that checking the whitefly population can reduce incidence. AgriLens does not list insecticide products or rates."
+      ],
+      "generalManagement": [
+        "Do not read leaf curl as a nutrient deficiency or as early blight. The combination of curling, short internodes, and a bushy plant is the pattern TNAU describes.",
+        "Removing infected plants reduces local spread only if whiteflies and alternate hosts are also addressed, which is an extension decision."
+      ],
+      "sources": [
+        "tnau-horti"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "tomato-damping-off",
+      "name": "Damping-off of tomato",
+      "cropId": "tomato",
+      "pathogen": "Pythium aphanidermatum",
+      "description": "TNAU describes damping-off, caused by Pythium aphanidermatum, as a serious nursery disease with a pre-emergence and a post-emergence phase. Before emergence, the young root and shoot are killed and the seedling rots completely. After emergence, the collar at soil level becomes soft and water-soaked, and seedlings topple or collapse.",
+      "symptoms": [
+        "tomato-root-rot",
+        "tomato-wilting",
+        "tomato-stem-lesions"
+      ],
+      "symptomNotes": {
+        "tomato-root-rot": "Pre-emergence damping-off includes complete rotting of the seedling, including the young root.",
+        "tomato-wilting": "Post-emergence seedlings topple or collapse.",
+        "tomato-stem-lesions": "The collar at ground level becomes soft and water-soaked."
+      },
+      "causes": [
+        "TNAU names Pythium aphanidermatum and describes the disease in the nursery rather than as a general field leaf disease."
+      ],
+      "prevention": [
+        "TNAU's horticultural page describes seed treatment with Trichoderma viride and gives a rate of 4 g/kg of seed. Confirm that practice with a current local recommendation before use.",
+        "AgriLens does not add other chemical seed-treatment rates."
+      ],
+      "generalManagement": [
+        "This record matches nursery collapse and rotting at the base. It is a poor match for spotted leaves on older field plants.",
+        "If older plants wilt but the nursery was healthy, compare Fusarium wilt and bacterial wilt instead."
+      ],
+      "sources": [
+        "tnau-horti"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "cotton-fusarium-wilt",
+      "name": "Fusarium wilt of cotton",
+      "cropId": "cotton",
+      "pathogen": "Fusarium oxysporum f. sp. vasinfectum",
+      "description": "ICAR-CICR describes Fusarium wilt as able to appear from the seedling stage through boll development. It can begin with necrotic spots on the cotyledons and net-like necrosis along the veins of new leaves. Plants then show leaf yellowing, wilting, and drooping, and may dry partly or completely. A lengthwise cut of roots, stems, or petioles shows dark-brown vascular tissue, which CICR calls the most characteristic sign. The north-zone guide says the disease commonly appears in heavy black alkaline soils and has historically affected Asiatic cottons, with recent reports on upland cotton as well.",
+      "symptoms": [
+        "cotton-cotyledon-necrosis",
+        "cotton-yellow-leaves",
+        "cotton-wilting"
+      ],
+      "symptomNotes": {
+        "cotton-cotyledon-necrosis": "CICR describes necrotic spots on cotyledons and net-like necrosis along veins, not a typical round leaf-spot disease of older plants only.",
+        "cotton-yellow-leaves": "Yellowing appears as the disease progresses, together with drooping.",
+        "cotton-wilting": "Leaves wilt and droop, and plants may dry partly or completely."
+      },
+      "causes": [
+        "Caused by Fusarium oxysporum f. sp. vasinfectum.",
+        "The north-zone CICR guide associates it with heavy black alkaline soils and with the period about 30–120 days after sowing.",
+        "CICR notes that nematode wounds can increase wilt severity."
+      ],
+      "prevention": [
+        "Use the CICR guides for variety choice. They stress that species and race susceptibility differ, so a variety decision needs local advice.",
+        "AgriLens does not list fungicide products or rates."
+      ],
+      "generalManagement": [
+        "Confirm with a lengthwise cut: dark-brown vascular tissue is the sign CICR highlights.",
+        "Do not confuse this wilt with cotton leaf curl, which curls and thickens veins and stunts plants without this vascular browning description."
+      ],
+      "sources": [
+        "cicr-guide",
+        "cicr-north"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "cotton-bacterial-blight",
+      "name": "Bacterial leaf blight of cotton",
+      "cropId": "cotton",
+      "pathogen": "Xanthomonas citri pv. malvacearum",
+      "description": "ICAR-CICR describes bacterial leaf blight, also called black arm or boll rot depending on the plant part, as caused by Xanthomonas citri pv. malvacearum. Seedling spots are small, round, and water-soaked, then turn brown or black. On older leaves, spots are limited by veins and become angular. They turn dark green, then brown or deep black. Leaves may yellow, wither, and drop. Infection can move down the petiole into the stem, the black-arm phase, and can also spot bolls. CICR notes a sticky amber ooze in humid conditions. The north-zone guide says the greasy look is clearest on the underside and that upper-surface lesions often have a yellow halo.",
+      "symptoms": [
+        "cotton-angular-spots",
+        "cotton-yellow-leaves",
+        "cotton-black-arm"
+      ],
+      "symptomNotes": {
+        "cotton-angular-spots": "Spots turn brown and are angular because veins stop them spreading evenly.",
+        "cotton-yellow-leaves": "CICR says severe infections cause leaves to turn yellow, wither, and drop.",
+        "cotton-black-arm": "Spread down the petiole into the young stem is the black-arm phase."
+      },
+      "causes": [
+        "Caused by Xanthomonas citri pv. malvacearum. CICR notes that the disease is systemic and seed-borne.",
+        "CICR says it is very severe in high humidity. The north-zone guide highlights the greasy, angular leaf spot as distinct from fungal foliar diseases."
+      ],
+      "prevention": [
+        "Because CICR describes the disease as seed-borne, seed health matters. Use the CICR guide and local seed advice rather than an AgriLens seed-treatment rate.",
+        "AgriLens does not list bactericide products or rates."
+      ],
+      "generalManagement": [
+        "Angular, vein-limited, greasy spots that later turn black fit this record better than a round fungal spot.",
+        "Read both CICR guides for the seedling, leaf, black-arm, and boll phases before removing plants or choosing a spray."
+      ],
+      "sources": [
+        "cicr-guide",
+        "cicr-north"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "cotton-leaf-curl",
+      "name": "Cotton leaf curl disease",
+      "cropId": "cotton",
+      "pathogen": "Begomovirus complex transmitted by whitefly (Bemisia tabaci)",
+      "description": "ICAR-CICR describes cotton leaf curl disease as a whitefly-transmitted begomovirus, often with beta and alpha satellites. The first symptoms are small vein thickenings on young upper leaves. Leaves curl upward or downward, and vein thickening increases. Leaves may form extra leaf-like growths called enations. Severe infection shortens internodes and stunts the plant, with fewer flowers, squares, and bolls. Plants infected very early may bear no fruiting bodies. CICR focuses severe impact on the north zone: Punjab, Haryana, and Rajasthan.",
+      "symptoms": [
+        "cotton-leaf-curling",
+        "cotton-stunted-growth"
+      ],
+      "symptomNotes": {
+        "cotton-leaf-curling": "Curling is upward or downward and is accompanied by thickened small veins. Enations may appear later.",
+        "cotton-stunted-growth": "Reduced internode length and stunting are described for severe or early infection."
+      },
+      "causes": [
+        "CICR attributes the disease to begomoviruses transmitted by Bemisia tabaci in a persistent circulative manner.",
+        "Weed and alternate hosts, including other malvaceous crops, can harbour the virus. Warm humid conditions that increase whitefly populations favour spread. CICR cites canopy temperatures about 33–40°C and relative humidity above 75% in the critical late-June to August window."
+      ],
+      "prevention": [
+        "CICR lists resistant or tolerant varieties or hybrids as the most effective step, and timely sowing from 15 April to 15 May in the north-zone guidance, avoiding sowing after 15 May.",
+        "CICR also describes border rows of desi cotton, avoiding citrus and other perennial whitefly hosts, early removal and deep burial of infected plants, and weed sanitation.",
+        "AgriLens does not list insecticide products or rates. CICR discusses whitefly monitoring, including yellow sticky traps and an action threshold, in the full guide."
+      ],
+      "generalManagement": [
+        "Look for thickened small veins on the underside of young leaves together with curling. That combination is more specific than curling alone.",
+        "Follow the CICR sowing-window and rogueing guidance with local officers in leaf-curl areas. Do not treat this as Fusarium wilt unless a stem cut shows the dark vascular browning CICR describes for wilt."
+      ],
+      "sources": [
+        "cicr-guide",
+        "cicr-north"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "chilli-powdery-mildew",
+      "name": "Powdery mildew of chilli",
+      "cropId": "chilli",
+      "pathogen": "Not renamed here. TNAU and ICAR-CCARI describe the disease as powdery mildew without AgriLens adding a species name beyond those pages.",
+      "description": "TNAU's chilli powdery-mildew page lists shedding of foliage and white powdery growth on the lower side of the leaves. ICAR-CCARI describes the characteristic white powdery growth on the leaves of the terminal shoots.",
+      "symptoms": [
+        "chilli-white-powder"
+      ],
+      "symptomNotes": {
+        "chilli-white-powder": "Both cited pages describe white powdery growth. TNAU places it on the lower side of the leaves."
+      },
+      "causes": [
+        "The cited pages identify the problem as powdery mildew. AgriLens does not add a pathogen species that those symptom pages did not state in the text used for this record."
+      ],
+      "prevention": [
+        "TNAU and ICAR-CCARI describe fungicide sprays and give rates. AgriLens does not repeat those products or rates.",
+        "Ask a local horticultural officer before spraying, and use the linked pages for the full recommendation."
+      ],
+      "generalManagement": [
+        "White powder on chilli leaves is the sign these pages document. Leaf curl is a separate virus problem with curled, small leaves and stunting, not a white coating.",
+        "Shedding of foliage is mentioned by TNAU but is not used as a separate symptom category in AgriLens."
+      ],
+      "sources": [
+        "tnau-chilli-pm",
+        "ccari-chilli"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "chilli-leaf-curl",
+      "name": "Chilli leaf curl",
+      "cropId": "chilli",
+      "pathogen": "Leaf curl virus transmitted by whitefly, as stated by TNAU",
+      "description": "TNAU describes chilli leaf curl as leaves curling toward the midrib and becoming deformed, with stunted growth from shortened internodes and leaves greatly reduced in size. Flower buds may drop before they are full size, and anthers may not contain pollen. TNAU says the virus is generally transmitted by whitefly. ICAR-CCARI describes curling on both leaf surfaces, puckering, blistering, thickened veins, clusters of small leaves, a bushy stunted plant, and few small flowers and fruits.",
+      "symptoms": [
+        "chilli-leaf-curling",
+        "chilli-stunted-growth"
+      ],
+      "symptomNotes": {
+        "chilli-leaf-curling": "Leaves curl toward the midrib and become deformed. ICAR-CCARI also describes puckering and blistering.",
+        "chilli-stunted-growth": "Shortened internodes, very small leaves, and a bushy habit are described by the cited pages."
+      },
+      "causes": [
+        "TNAU says the virus is generally transmitted by whitefly.",
+        "ICAR-CCARI notes a wide host range, including tobacco, bell pepper, and several weeds."
+      ],
+      "prevention": [
+        "TNAU says whitefly control measures help. It does not print a product rate on the short page used here, and AgriLens does not add one.",
+        "ICAR-CCARI lists rouging of infected plants and removal of weeds. That page also lists insecticide rates. AgriLens does not repeat those rates."
+      ],
+      "generalManagement": [
+        "Curling with tiny leaves and a stunted bushy plant fits this record. White powder on the leaf belongs with powdery mildew instead.",
+        "Remove infected plants only as part of the wider whitefly and weed guidance on the cited pages."
+      ],
+      "sources": [
+        "tnau-chilli-curl",
+        "ccari-chilli"
+      ],
+      "lastReviewed": "2026-12-17"
+    },
+    {
+      "id": "chilli-bacterial-wilt",
+      "name": "Bacterial wilt of chilli",
+      "cropId": "chilli",
+      "pathogen": "Not given a species name in the ICAR-CCARI notes used here",
+      "description": "ICAR-CCARI describes bacterial wilt of chilli as occurring in scattered plants or groups of plants. The characteristic feature is wilting of the entire plant with no leaf yellowing. A cross-section of the root or lower stem, suspended in water, exudes milky streams of bacteria from the vascular system. The notes say the bacteria have a wide host range, can survive in soil for long periods, and are favoured by wet, warm conditions.",
+      "symptoms": [
+        "chilli-wilting"
+      ],
+      "symptomNotes": {
+        "chilli-wilting": "ICAR-CCARI specifically says the whole plant wilts with no leaf yellowing. Do not expect yellow leaves in this record."
+      },
+      "causes": [
+        "ICAR-CCARI says the bacteria survive in soil for long periods, have a wide host range, and are favoured by wet, warm conditions.",
+        "A species name was not taken from that page for this record, so none is added here."
+      ],
+      "prevention": [
+        "The portion of the ICAR-CCARI page used for this record describes symptoms and conditions, not a management recipe. Open the source before choosing a practice.",
+        "AgriLens does not invent a rotation scheme or a chemical rate for this disease."
+      ],
+      "generalManagement": [
+        "The water test on the CCARI page, milky bacterial streams from the cut root or lower stem, is the documented way to tell this wilt from problems that also yellow the leaves.",
+        "If leaves are curling and the plant is bushy and stunted, compare chilli leaf curl instead."
+      ],
+      "sources": [
+        "ccari-chilli"
+      ],
+      "lastReviewed": "2026-12-17"
+    }
+  ]
+}
