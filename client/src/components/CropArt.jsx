@@ -1,11 +1,13 @@
 import { useState } from 'react'
 
+const base = import.meta.env.BASE_URL || '/'
+
 const themes = {
-  rice: ['#14532d', '#86efac', 'Rice', '/images/crops/rice.jpg', 'Rice plants growing in a green paddy field'],
-  wheat: ['#a16207', '#fde68a', 'Wheat', '/images/crops/wheat.jpg', 'Golden mature wheat crop field'],
-  tomato: ['#9f1239', '#fecdd3', 'Tomato', '/images/crops/tomato.jpg', 'Tomato plants with ripening fruits on the vine'],
-  cotton: ['#1e3a8a', '#e0f2fe', 'Cotton', '/images/crops/cotton.jpg', 'Cotton plant with open white cotton boll'],
-  chilli: ['#c2410c', '#ffedd5', 'Chilli', '/images/crops/chilli.jpg', 'Chilli pepper plant with green and red chillies']
+  rice: ['#14532d', '#86efac', 'Rice', `${base}images/crops/rice.jpg`, 'Rice plants growing in a green paddy field'],
+  wheat: ['#a16207', '#fde68a', 'Wheat', `${base}images/crops/wheat.jpg`, 'Golden mature wheat crop field'],
+  tomato: ['#9f1239', '#fecdd3', 'Tomato', `${base}images/crops/tomato.jpg`, 'Tomato plants with ripening fruits on the vine'],
+  cotton: ['#1e3a8a', '#e0f2fe', 'Cotton', `${base}images/crops/cotton.jpg`, 'Cotton plant with open white cotton boll'],
+  chilli: ['#c2410c', '#ffedd5', 'Chilli', `${base}images/crops/chilli.jpg`, 'Chilli pepper plant with green and red chillies']
 }
 
 export default function CropArt({ cropId, cropName, className = '' }) {
